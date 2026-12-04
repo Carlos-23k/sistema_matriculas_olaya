@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+sistema_matriculas_olaya.txt.bak
+test_matriculas.txt*
+test_constancias/
